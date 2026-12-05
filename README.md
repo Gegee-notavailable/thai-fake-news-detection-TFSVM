@@ -9,3 +9,6 @@ https://colab.research.google.com/drive/1u80pej8H-0XfH-A44veb4-XJMtBhf93E?usp=sh
 
 dataset ที่ใช้เทรน
 [EXt1/Thai-True-Fake-News · Datasets at Hugging Face ](https://huggingface.co/datasets/EXt1/Thai-True-Fake-News?utm_source=chatgpt.com)
+
+รวมลิ้งค์
+[EXt1/Thai-True-Fake-News · Datasets at Hugging Face ](https://docs.google.com/document/d/1UyT0faCgdBz0XAYcJulWNwsHjV23_10rCmGS40MsoEc/edit?usp=sharing)
